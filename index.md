@@ -20,6 +20,13 @@ lang: en
     <button class="news-nav news-nav-prev" onclick="document.getElementById('newsCarousel').scrollBy({left:-300,behavior:'smooth'})" aria-label="Previous">&#10094;</button>
     <div class="news-carousel" id="newsCarousel">
       <div class="news-card">
+        <div class="news-card-date">🎉 Dec 2026</div>
+        <div class="news-card-title">Paper accepted to <strong>AAAI 2027</strong>!</div>
+        <ul class="news-card-list">
+          <li><a href="https://arxiv.org/abs/2610.34413" target="_blank" rel="noopener">In-Context Adapter Generation for Compositional Generalization in Large Audio Language Models</a></li>
+        </ul>
+      </div>
+      <div class="news-card">
         <div class="news-card-date">🎉 Sep 2026</div>
         <div class="news-card-title">Seven papers accepted to <a href="https://www.ncmmsc.org.cn/" target="_blank" rel="noopener"><strong>NCMMSC 2026</strong></a>: four oral and three poster!</div>
         <ul class="news-card-list">

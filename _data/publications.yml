@@ -60,8 +60,8 @@
   theme: alignment
   title: In-Context Adapter Generation for Compositional Generalization in Large Audio Language Models
   authors: Yiwei Guo, Siqi Huang, Bohan Li, Jing Peng, Hankun Wang, Zhihan Li, Kai Yu
-  venue: arXiv preprint
-  year: 2026
+  venue: AAAI 2027 (accepted)
+  year: 2027
   links:
     arxiv: https://arxiv.org/abs/2610.34413
   selected: true

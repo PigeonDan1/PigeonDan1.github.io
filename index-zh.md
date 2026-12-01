@@ -20,6 +20,13 @@ lang: zh
     <button class="news-nav news-nav-prev" onclick="document.getElementById('newsCarouselZh').scrollBy({left:-300,behavior:'smooth'})" aria-label="Previous">&#10094;</button>
     <div class="news-carousel" id="newsCarouselZh">
       <div class="news-card">
+        <div class="news-card-date">🎉 2026年12月</div>
+        <div class="news-card-title">论文被 <strong>AAAI 2027</strong> 接收！</div>
+        <ul class="news-card-list">
+          <li><a href="https://arxiv.org/abs/2610.34413" target="_blank" rel="noopener">In-Context Adapter Generation for Compositional Generalization in Large Audio Language Models</a></li>
+        </ul>
+      </div>
+      <div class="news-card">
         <div class="news-card-date">🎉 2026年9月</div>
         <div class="news-card-title">七篇论文被 <a href="https://www.ncmmsc.org.cn/" target="_blank" rel="noopener"><strong>NCMMSC 2026</strong></a> 接收：四篇 Oral、三篇 Poster！</div>
         <ul class="news-card-list">
