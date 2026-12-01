@@ -41,7 +41,7 @@ lang: en
       </div>
       <div class="news-card">
         <div class="news-card-date">🎉 Sep 2026</div>
-        <div class="news-card-title">Two papers to <strong>EMNLP 2026</strong> (Findings)</div>
+        <div class="news-card-title">Two papers accepted to <strong>EMNLP 2026</strong></div>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2603.10468" target="_blank" rel="noopener">G-STAR</a></li>
           <li><a href="https://arxiv.org/abs/2602.11546" target="_blank" rel="noopener">TC-BiMamba</a></li>

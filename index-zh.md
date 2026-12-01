@@ -41,7 +41,7 @@ lang: zh
       </div>
       <div class="news-card">
         <div class="news-card-date">🎉 2026年9月</div>
-        <div class="news-card-title">两篇论文被 <strong>EMNLP 2026</strong>（Findings）接收</div>
+        <div class="news-card-title">两篇论文被 <strong>EMNLP 2026</strong> 接收</div>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2603.10468" target="_blank" rel="noopener">G-STAR</a></li>
           <li><a href="https://arxiv.org/abs/2602.11546" target="_blank" rel="noopener">TC-BiMamba</a></li>

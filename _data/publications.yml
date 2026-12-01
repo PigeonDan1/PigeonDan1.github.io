@@ -130,7 +130,7 @@
 - theme: asr
   title: 'TC-BiMamba: Trans-Chunk bidirectionally within BiMamba for unified streaming and non-streaming ASR'
   authors: Qingshun She*, Jing Peng*, Yangui Fang, Yu Xi, Kai Yu
-  venue: Findings of EMNLP 2026 (accepted)
+  venue: EMNLP 2026 (accepted)
   year: 2026
   links:
     arxiv: https://arxiv.org/abs/2602.11546
@@ -202,7 +202,7 @@
 - theme: complex-asr
   title: 'G-STAR: End-to-End Global Speaker-Tracking Attributed Recognition'
   authors: Jing Peng*, Z. Chen*, H. Li*, Y. Wang, D. Ma, M. Li, Y. Du, D. Xu, K. Yu, S. Wang
-  venue: Findings of EMNLP 2026 (accepted)
+  venue: EMNLP 2026 (accepted)
   year: 2026
   links:
     arxiv: https://arxiv.org/abs/2603.10468
@@ -289,8 +289,8 @@
 - theme: audio-agents
   title: 'Audio-Mind: An Auditable Agentic Framework for Audio Understanding'
   authors: Yucheng Wang*, Jing Peng*, Hanqi Li, Chenghao Wang, Wenming Tu, Yu Xi, Zhaokai Sun, Kai Yu, Shuai Wang
-  venue: submitted to EMNLP 2026
-  year: 2026
+  venue: submitted to ICASSP 2027
+  year: 2027
   links:
     arxiv: https://arxiv.org/abs/2605.28480
   id: audio-mind

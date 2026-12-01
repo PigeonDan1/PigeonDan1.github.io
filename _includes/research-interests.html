@@ -12,7 +12,7 @@
                 {% assign paper_label = paper.short_title | default: paper.title %}
                 {% assign paper_status = paper.highlight | default: paper.venue | default: paper.year | append: "" %}
                 {% unless paper.highlight %}
-                  {% assign paper_status = paper_status | replace: "IEEE Journal of Selected Topics in Signal Processing", "IEEE JSTSP" | replace: "Findings of EMNLP", "EMNLP Findings" %}
+                  {% assign paper_status = paper_status | replace: "IEEE Journal of Selected Topics in Signal Processing", "IEEE JSTSP" %}
                   {% assign paper_status = paper_status | remove: " (accepted)" | replace: " (accepted, ", " · " | replace: "; ", " · " | remove: ")" %}
                 {% endunless %}
                 {% if paper.year %}
