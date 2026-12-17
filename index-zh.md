@@ -23,7 +23,7 @@ lang: zh
         <div class="news-card-date">🎉 2026年12月</div>
         <div class="news-card-title">论文被 <strong>ICLR 2027</strong> 接收！</div>
         <ul class="news-card-list">
-          <li><a href="https://arxiv.org/abs/2610.32198" target="_blank" rel="noopener">SURE-Tagger</a></li>
+          <li><a href="https://arxiv.org/abs/2610.32198" target="_blank" rel="noopener">SURE-Tagger: Structured Speech Representations for Compositional Evaluation and Targeted Data Selection</a></li>
         </ul>
       </div>
       <div class="news-card">
