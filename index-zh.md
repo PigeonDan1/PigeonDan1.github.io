@@ -21,6 +21,13 @@ lang: zh
     <div class="news-carousel" id="newsCarouselZh">
       <div class="news-card">
         <div class="news-card-date">🎉 2026年12月</div>
+        <div class="news-card-title">论文被 <strong>ICLR 2027</strong> 接收！</div>
+        <ul class="news-card-list">
+          <li><a href="https://arxiv.org/abs/2610.32198" target="_blank" rel="noopener">SURE-Tagger</a></li>
+        </ul>
+      </div>
+      <div class="news-card">
+        <div class="news-card-date">🎉 2026年12月</div>
         <div class="news-card-title">论文被 <strong>AAAI 2027</strong> 接收！</div>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2610.34413" target="_blank" rel="noopener">In-Context Adapter Generation for Compositional Generalization in Large Audio Language Models</a></li>

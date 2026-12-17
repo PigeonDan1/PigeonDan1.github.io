@@ -21,6 +21,13 @@ lang: en
     <div class="news-carousel" id="newsCarousel">
       <div class="news-card">
         <div class="news-card-date">🎉 Dec 2026</div>
+        <div class="news-card-title">Paper accepted to <strong>ICLR 2027</strong>!</div>
+        <ul class="news-card-list">
+          <li><a href="https://arxiv.org/abs/2610.32198" target="_blank" rel="noopener">SURE-Tagger</a></li>
+        </ul>
+      </div>
+      <div class="news-card">
+        <div class="news-card-date">🎉 Dec 2026</div>
         <div class="news-card-title">Paper accepted to <strong>AAAI 2027</strong>!</div>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2610.34413" target="_blank" rel="noopener">In-Context Adapter Generation for Compositional Generalization in Large Audio Language Models</a></li>

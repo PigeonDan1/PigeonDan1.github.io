@@ -9,8 +9,9 @@
   theme: evaluation
   title: 'SURE-Tagger: Structured Speech Representations for Compositional Evaluation and Targeted Data Selection'
   authors: Jing Peng, Huifei Wang, Weihan Chen, Shuo Gao, Bicheng Zhang, Junhao Du, Hanqi Li, Chaolei Liu, Wen Wen, Tao Liu, Xu Li, Yu Xi, Shuai Wang, Kai Yu
-  venue: arXiv preprint
-  year: 2026
+  venue: ICLR 2027 (accepted)
+  year: 2027
+  highlight: ICLR 2027
   description: Semi-structured speech representations for compositional evaluation and targeted data selection.
   description_zh: 用于可组合评测与定向数据选择的半结构化语音表征。
   links:
