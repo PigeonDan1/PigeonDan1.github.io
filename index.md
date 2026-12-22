@@ -20,6 +20,22 @@ lang: en
     <button class="news-nav news-nav-prev" onclick="document.getElementById('newsCarousel').scrollBy({left:-300,behavior:'smooth'})" aria-label="Previous">&#10094;</button>
     <div class="news-carousel" id="newsCarousel">
       <div class="news-card">
+        <div class="news-card-date">🏆 Dec 2026</div>
+        <div class="news-card-title">Released <a href="https://huggingface.co/AISpeech/aispeech-ASR-pro-1212-hf" target="_blank" rel="noopener"><strong>aispeech-ASR-pro-1212-hf</strong></a> — <strong>#1 open-source system</strong> on the <a href="https://huggingface.co/spaces/hf-audio/open_asr_leaderboard" target="_blank" rel="noopener">Open ASR Leaderboard</a>!</div>
+        <ul class="news-card-list">
+          <li>Achieved 4.07% average WER across seven public splits, with 0.89% / 1.81% WER on LibriSpeech test-clean / test-other.</li>
+          <li>Integrates SURE-Tagger, READ, and TIMUSE for targeted data selection, acoustic grounding, and robust speech restoration.</li>
+        </ul>
+      </div>
+      <div class="news-card">
+        <div class="news-card-date">🚀 Dec 2026</div>
+        <div class="news-card-title"><a href="https://github.com/studio-dots-ai/dots.scribe" target="_blank" rel="noopener"><strong>dots.scribe</strong></a> is now fully launched! <em>(Project Co-leader)</em></div>
+        <ul class="news-card-list">
+          <li>Multi-speaker ASR and diarization with 91.9% sustained overlap recall and 5.43% DER on CHiME-8 NOTSOFAR-1.</li>
+          <li>Explore the <a href="https://studio-dots-ai.github.io/dots.scribe/" target="_blank" rel="noopener">interactive demo</a>.</li>
+        </ul>
+      </div>
+      <div class="news-card">
         <div class="news-card-date">🎉 Dec 2026</div>
         <div class="news-card-title">Paper accepted to <strong>ICLR 2027</strong>!</div>
         <ul class="news-card-list">

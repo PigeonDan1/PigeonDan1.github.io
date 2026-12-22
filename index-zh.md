@@ -20,6 +20,22 @@ lang: zh
     <button class="news-nav news-nav-prev" onclick="document.getElementById('newsCarouselZh').scrollBy({left:-300,behavior:'smooth'})" aria-label="Previous">&#10094;</button>
     <div class="news-carousel" id="newsCarouselZh">
       <div class="news-card">
+        <div class="news-card-date">🏆 2026年12月</div>
+        <div class="news-card-title">发布 <a href="https://huggingface.co/AISpeech/aispeech-ASR-pro-1212-hf" target="_blank" rel="noopener"><strong>aispeech-ASR-pro-1212-hf</strong></a>，位列 <a href="https://huggingface.co/spaces/hf-audio/open_asr_leaderboard" target="_blank" rel="noopener">Open ASR Leaderboard</a> <strong>开源系统第一</strong>！</div>
+        <ul class="news-card-list">
+          <li>七个公开数据集划分平均 WER 为 4.07%，LibriSpeech test-clean / test-other 上分别为 0.89% / 1.81%。</li>
+          <li>融合 SURE-Tagger、READ 与 TIMUSE，实现定向数据选择、声学对齐和鲁棒语音修复。</li>
+        </ul>
+      </div>
+      <div class="news-card">
+        <div class="news-card-date">🚀 2026年12月</div>
+        <div class="news-card-title"><a href="https://github.com/studio-dots-ai/dots.scribe" target="_blank" rel="noopener"><strong>dots.scribe</strong></a> 全面推出！<em>（项目共同负责人）</em></div>
+        <ul class="news-card-list">
+          <li>面向多说话人 ASR 与说话人分离，在 CHiME-8 NOTSOFAR-1 上实现 91.9% 持续重叠语音召回率和 5.43% DER。</li>
+          <li>体验<a href="https://studio-dots-ai.github.io/dots.scribe/" target="_blank" rel="noopener">交互式 Demo</a>。</li>
+        </ul>
+      </div>
+      <div class="news-card">
         <div class="news-card-date">🎉 2026年12月</div>
         <div class="news-card-title">论文被 <strong>ICLR 2027</strong> 接收！</div>
         <ul class="news-card-list">
