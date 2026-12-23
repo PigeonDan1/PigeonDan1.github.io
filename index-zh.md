@@ -38,6 +38,7 @@ lang: zh
       <div class="news-card">
         <div class="news-card-date">🎉 2026年12月</div>
         <div class="news-card-title">论文被 <strong>ICLR 2027</strong> 接收！</div>
+        <p class="news-card-story">SURE-Tagger 将语音转化为半结构化、属性级的表征，便于定位模型短板，并更有针对性地选择训练数据。</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2610.32198" target="_blank" rel="noopener">SURE-Tagger: Structured Speech Representations for Compositional Evaluation and Targeted Data Selection</a></li>
         </ul>
@@ -45,6 +46,7 @@ lang: zh
       <div class="news-card">
         <div class="news-card-date">🎉 2026年12月</div>
         <div class="news-card-title">论文被 <strong>AAAI 2027</strong> 接收！</div>
+        <p class="news-card-story">这项工作通过上下文生成适配器，让大音频语言模型能够重新组合已学能力，并泛化到未见过的组合任务。</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2610.34413" target="_blank" rel="noopener">In-Context Adapter Generation for Compositional Generalization in Large Audio Language Models</a></li>
         </ul>
@@ -52,6 +54,7 @@ lang: zh
       <div class="news-card">
         <div class="news-card-date">🎉 2026年9月</div>
         <div class="news-card-title">七篇论文被 <a href="https://www.ncmmsc.org.cn/" target="_blank" rel="noopener"><strong>NCMMSC 2026</strong></a> 接收：四篇 Oral、三篇 Poster！</div>
+        <p class="news-card-story">这些工作覆盖可复现评测、多语种语音对齐、多说话人建模、定向数据采样与空间音频，贯穿数据、训练与评测环节。</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2609.39030" target="_blank" rel="noopener">SURE-EVAL</a> — <em>Oral</em></li>
           <li><a href="https://arxiv.org/abs/2611.00692" target="_blank" rel="noopener">Multilingual TASU</a> — <em>Oral · Spotlight (only 6 papers)</em></li>
@@ -65,6 +68,7 @@ lang: zh
       <div class="news-card">
         <div class="news-card-date">🎉 2026年9月</div>
         <div class="news-card-title">两篇论文被 <strong>EMNLP 2026</strong> 接收</div>
+        <p class="news-card-story">G-STAR 通过全局说话人跟踪实现端到端的说话人归属转录；TC-BiMamba 则利用跨块双向建模，统一流式与非流式 ASR。</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2603.10468" target="_blank" rel="noopener">G-STAR</a></li>
           <li><a href="https://arxiv.org/abs/2602.11546" target="_blank" rel="noopener">TC-BiMamba</a></li>
@@ -73,14 +77,12 @@ lang: zh
       <div class="news-card">
         <div class="news-card-date">🚀 2026年7月</div>
         <div class="news-card-title"><a href="https://github.com/QwenAudio/qwen-audio-agent" target="_blank"><strong>Qwen-Audio-Agent</strong></a> 开源发布</div>
-        <ul class="news-card-list">
-          <li>音频智能体框架</li>
-          <li>架构优化与后端模型扩充</li>
-        </ul>
+        <p class="news-card-story">一个模块化音频智能体框架，将音频理解模型、工具调用与多步工作流连接起来。我主要负责架构优化与后端模型扩展。</p>
       </div>
       <div class="news-card">
         <div class="news-card-date">🥳 2026年5月</div>
         <div class="news-card-title">四篇 Oral 论文被 <strong>Interspeech 2026</strong> 接收！</div>
+        <p class="news-card-story">TASU2 面向可控语音—语言对齐与低资源适配，SURE 用于统一并复现语音理解实验；RAS 提供面向可靠性的 ASR 指标，VISA 则利用视觉信息增强智能体的音频推理能力。</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2604.08384" target="_blank" rel="noopener">TASU2</a> — <em>Oral</em></li>
           <li><a href="https://arxiv.org/abs/2605.30899" target="_blank" rel="noopener">SURE</a> — <em>Oral</em></li>
@@ -91,6 +93,7 @@ lang: zh
       <div class="news-card">
         <div class="news-card-date">📖 2025年11月</div>
         <div class="news-card-title">Survey 发表于 <strong>IEEE JSTSP</strong></div>
+        <p class="news-card-story">系统梳理语音大模型的架构、训练策略、任务与评测方法，并总结语音理解领域仍待解决的关键挑战。</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2410.18908" target="_blank" rel="noopener">A Survey on Speech Large Language Models for Understanding</a></li>
         </ul>
@@ -98,6 +101,7 @@ lang: zh
       <div class="news-card">
         <div class="news-card-date">🎊 2025年10月</div>
         <div class="news-card-title">三篇论文被 <strong>ICASSP 2026</strong> 接收！</div>
+        <p class="news-card-story">TASU 通过纯文本训练实现语音—语言对齐，MOSA 利用轻量适配器混合提升多语种 ASR；ISA-Bench 则衡量大音频语言模型对不同指令的敏感程度。</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2511.03310" target="_blank" rel="noopener">TASU</a> — <em>Oral</em></li>
           <li><a href="https://arxiv.org/abs/2508.18998" target="_blank" rel="noopener">MOSA</a> — <em>Poster</em></li>
@@ -107,6 +111,7 @@ lang: zh
       <div class="news-card">
         <div class="news-card-date">🔥 2025年8月</div>
         <div class="news-card-title">两篇论文被 <strong>ASRU 2025</strong> 接收！</div>
+        <p class="news-card-story">第一项工作通过纯文本微调，将语音大模型适配到低资源领域；第二项工作以验证为核心设计三阶段 LLM 框架，减少 ASR 纠错中的幻觉。</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2506.05671" target="_blank" rel="noopener">Low-Resource Domain Adaptation</a></li>
           <li><a href="https://arxiv.org/abs/2505.24347" target="_blank" rel="noopener">Fewer Hallucinations, More Verification</a></li>

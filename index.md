@@ -38,6 +38,7 @@ lang: en
       <div class="news-card">
         <div class="news-card-date">🎉 Dec 2026</div>
         <div class="news-card-title">Paper accepted to <strong>ICLR 2027</strong>!</div>
+        <p class="news-card-story">SURE-Tagger turns speech into semi-structured, attribute-level representations, making it easier to diagnose model weaknesses and select targeted training data.</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2610.32198" target="_blank" rel="noopener">SURE-Tagger: Structured Speech Representations for Compositional Evaluation and Targeted Data Selection</a></li>
         </ul>
@@ -45,6 +46,7 @@ lang: en
       <div class="news-card">
         <div class="news-card-date">🎉 Dec 2026</div>
         <div class="news-card-title">Paper accepted to <strong>AAAI 2027</strong>!</div>
+        <p class="news-card-story">This work generates adapters in context, allowing large audio language models to recombine learned capabilities and generalize to unseen compositional tasks.</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2610.34413" target="_blank" rel="noopener">In-Context Adapter Generation for Compositional Generalization in Large Audio Language Models</a></li>
         </ul>
@@ -52,6 +54,7 @@ lang: en
       <div class="news-card">
         <div class="news-card-date">🎉 Sep 2026</div>
         <div class="news-card-title">Seven papers accepted to <a href="https://www.ncmmsc.org.cn/" target="_blank" rel="noopener"><strong>NCMMSC 2026</strong></a>: four oral and three poster!</div>
+        <p class="news-card-story">These works span reproducible evaluation, multilingual speech alignment, multi-speaker modeling, targeted data sampling, and spatial audio, connecting the pipeline from data and training to evaluation.</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2609.39030" target="_blank" rel="noopener">SURE-EVAL</a> — <em>Oral</em></li>
           <li><a href="https://arxiv.org/abs/2611.00692" target="_blank" rel="noopener">Multilingual TASU</a> — <em>Oral · Spotlight (only 6 papers)</em></li>
@@ -65,6 +68,7 @@ lang: en
       <div class="news-card">
         <div class="news-card-date">🎉 Sep 2026</div>
         <div class="news-card-title">Two papers accepted to <strong>EMNLP 2026</strong></div>
+        <p class="news-card-story">G-STAR tracks speakers globally for end-to-end speaker-attributed transcription. TC-BiMamba uses trans-chunk bidirectional modeling to unify streaming and non-streaming ASR.</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2603.10468" target="_blank" rel="noopener">G-STAR</a></li>
           <li><a href="https://arxiv.org/abs/2602.11546" target="_blank" rel="noopener">TC-BiMamba</a></li>
@@ -73,14 +77,12 @@ lang: en
       <div class="news-card">
         <div class="news-card-date">🚀 Jul 2026</div>
         <div class="news-card-title">Open-sourced <a href="https://github.com/QwenAudio/qwen-audio-agent" target="_blank"><strong>Qwen-Audio-Agent</strong></a></div>
-        <ul class="news-card-list">
-          <li>Audio agent framework</li>
-          <li>Architecture optimization & backend model expansion</li>
-        </ul>
+        <p class="news-card-story">A modular framework for building audio agents that connect audio understanding models with tools and multi-step workflows. I contributed architecture optimization and expanded backend model support.</p>
       </div>
       <div class="news-card">
         <div class="news-card-date">🥳 May 2026</div>
         <div class="news-card-title">Four oral papers accepted to <strong>Interspeech 2026</strong>!</div>
+        <p class="news-card-story">TASU2 improves controllable speech–language alignment and low-resource adaptation, while SURE makes speech-understanding experiments unified and reproducible. RAS provides a reliability-oriented ASR metric, and VISA strengthens audio reasoning with visual information for agentic tasks.</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2604.08384" target="_blank" rel="noopener">TASU2</a> — <em>Oral</em></li>
           <li><a href="https://arxiv.org/abs/2605.30899" target="_blank" rel="noopener">SURE</a> — <em>Oral</em></li>
@@ -91,6 +93,7 @@ lang: en
       <div class="news-card">
         <div class="news-card-date">📖 Nov 2025</div>
         <div class="news-card-title">Survey published in <strong>IEEE JSTSP</strong></div>
+        <p class="news-card-story">A systematic overview of speech LLM architectures, training strategies, tasks, and evaluation, highlighting open challenges for speech understanding.</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2410.18908" target="_blank" rel="noopener">A Survey on Speech Large Language Models for Understanding</a></li>
         </ul>
@@ -98,6 +101,7 @@ lang: en
       <div class="news-card">
         <div class="news-card-date">🎊 Oct 2025</div>
         <div class="news-card-title">Three papers accepted to <strong>ICASSP 2026</strong>!</div>
+        <p class="news-card-story">TASU aligns speech and language using text-only training, while MOSA uses mixtures of lightweight adapters for multilingual ASR. ISA-Bench measures how sensitively large audio language models respond to different instructions.</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2511.03310" target="_blank" rel="noopener">TASU</a> — <em>Oral</em></li>
           <li><a href="https://arxiv.org/abs/2508.18998" target="_blank" rel="noopener">MOSA</a> — <em>Poster</em></li>
@@ -107,6 +111,7 @@ lang: en
       <div class="news-card">
         <div class="news-card-date">🔥 Aug 2025</div>
         <div class="news-card-title">Two papers accepted to <strong>ASRU 2025</strong>!</div>
+        <p class="news-card-story">The first work adapts speech LLMs to low-resource domains through text-only fine-tuning. The second reduces ASR correction hallucinations with a three-stage LLM framework built around verification.</p>
         <ul class="news-card-list">
           <li><a href="https://arxiv.org/abs/2506.05671" target="_blank" rel="noopener">Low-Resource Domain Adaptation</a></li>
           <li><a href="https://arxiv.org/abs/2505.24347" target="_blank" rel="noopener">Fewer Hallucinations, More Verification</a></li>
