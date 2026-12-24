@@ -20,6 +20,19 @@
     project: https://me-chuan.github.io/sure-tagger/
   selected: true
   home_order: 1
+- id: tea
+  short_title: TEA
+  theme: evaluation
+  title: 'TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking'
+  authors: Jing Peng, Lizheng Wang, Bowen Wang, Hanqi Li, Ruichen Sun, Yuncong Hu, Kai Yu
+  venue: arXiv preprint
+  year: 2026
+  description: A trusted execution environment-based framework that binds benchmark configurations, raw outputs, and scores to attested distributed runs for verifiable speech model evaluation.
+  description_zh: 基于可信执行环境的分布式语音评测框架，将评测配置、原始输出与得分绑定到可验证的运行过程。
+  links:
+    arxiv: https://arxiv.org/abs/2612.37299
+  selected: true
+  home_order: 20
 - theme: evaluation
   title: 'SURE-EVAL: A Systematic and Unified Agentic Framework for Reproducible Evaluation'
   authors: Jing Peng*, Junhao Du*, Yixuan Wang*, Bowen Wang*, Hanqi Li*, Chaolei Liu, Weihan Chen, Haohui Xie, Ruichen Sun, Chenghao Wang, Wen Wen, Guanyu Chen, Xiaoyu Gu, Haoyu Li, Yiwei Guo, Bohan Li, Tao Liu, Yucheng Wang, Yu Xi, Yihua Zhou, Qiang Zhou, Feng Lu, Shuai Wang, Kai Yu
@@ -211,6 +224,21 @@
   short_title: G-STAR
   selected: true
   home_order: 11
+- id: dots-scribe
+  short_title: dots.scribe
+  theme: complex-asr
+  title: 'dots.scribe Technical Report'
+  authors: Yufeng Ma, Jing Peng, Junfeng Tian, Da Zheng, Bohan Li, Hankun Wang, Shi Lian, Changtao Li, Chiyang Zeng, Yun Xing, Yun Tian, La Mi, Hongye Luan, Colin Zhang, Shuai Wang, Kai Yu
+  venue: arXiv preprint
+  year: 2026
+  description: A unified end-to-end bilingual speaker-attributed ASR model with interleaved decimal timestamps and high-recall overlapping-speech transcription.
+  description_zh: 统一的端到端中英文说话人归属 ASR 模型，采用交错十进制时间戳，支持高召回的重叠语音转写。
+  links:
+    arxiv: https://arxiv.org/abs/2612.37240
+    code: https://github.com/studio-dots-ai/dots.scribe
+    project: https://studio-dots-ai.github.io/dots.scribe/
+  selected: true
+  home_order: 21
 - theme: complex-asr
   title: 'MOSA: Mixtures of Simple Adapters Outperform Monolithic Approaches in LLM-based Multilingual ASR'
   authors: Junjie Li, Jing Peng, Yangui Fang, Shuai Wang, Kai Yu

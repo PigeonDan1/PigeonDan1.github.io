@@ -2,8 +2,8 @@
   icon: "📊"
   title: "Reproducible Research & Reliable Evaluation"
   title_zh: "可复现研究与可靠评测"
-  description: "The SURE series connects reproducible experimentation, agentic evaluation, and semi-structured speech representations for compositional analysis."
-  description_zh: "以 SURE 系列连接可复现实验、智能体评测与半结构化语音表征，支持可组合的条件分析与可靠评估。"
+  description: "Reproducible experimentation, agentic evaluation, semi-structured speech representations, and attested distributed benchmarking for reliable speech evaluation."
+  description_zh: "研究可复现实验、智能体评测、半结构化语音表征与可验证的分布式基准测试，提升语音评测的可靠性。"
 
 - id: alignment
   icon: "🔗"
